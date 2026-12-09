@@ -6,20 +6,25 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 import uuid
-from typing import Any
+from typing import Any, Callable
 
 
 class RunRegistry:
 	"""Create run directories and maintain the persisted D-08 run list."""
 
-	def __init__(self, root: Path | None = None) -> None:
+	def __init__(
+		self,
+		root: Path | None = None,
+		on_run_created: Callable[[str, str], None] | None = None,
+	) -> None:
 		"""Initialize registry storage below the selected workspace."""
 		workspace = root or Path(__file__).resolve().parent
+		self._on_run_created = on_run_created
 		self.root = workspace / "runs"
 		self.run_list_path = self.root / "run-list.json"
 		self.root.mkdir(parents=True, exist_ok=True)
 
-	def create_run(self, controls: dict[str, Any]) -> tuple[str, Path]:
+	def create_run(self, controls: dict[str, Any], d01: str = "") -> tuple[str, Path]:
 		"""Create a unique run entry and return its identifier and directory."""
 		run_id = f"run-{datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')}-{uuid.uuid4().hex[:8]}"
 		run_path = self.root / run_id
@@ -34,6 +39,8 @@ class RunRegistry:
 		entries = self._read_entries()
 		entries.append(entry)
 		self._write_entries(entries)
+		if self._on_run_created is not None:
+			self._on_run_created(run_id, d01)
 		return run_id, run_path
 
 	def update_run(self, run_id: str, **updates: Any) -> None:

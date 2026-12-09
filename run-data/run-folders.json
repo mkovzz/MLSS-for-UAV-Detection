@@ -1,0 +1,74 @@
+[
+  {
+    "runId": "run-20261209T022950Z-53de73c2",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T022950Z-53de73c2",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": true,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  },
+  {
+    "runId": "run-20261209T025021Z-38d7441d",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T025021Z-38d7441d",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": true,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  },
+  {
+    "runId": "run-20261209T031543Z-732959cb",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T031543Z-732959cb",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": false,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  },
+  {
+    "runId": "run-20261209T032720Z-abb54486",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T032720Z-abb54486",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": false,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  },
+  {
+    "runId": "run-20261209T033329Z-2def58a7",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T033329Z-2def58a7",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": false,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  },
+  {
+    "runId": "run-20261209T033640Z-1139356b",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T033640Z-1139356b",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": false,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  },
+  {
+    "runId": "run-20261209T034022Z-285bb9a4",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T034022Z-285bb9a4",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": false,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  },
+  {
+    "runId": "run-20261209T035304Z-2d799b46",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T035304Z-2d799b46",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": true,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  },
+  {
+    "runId": "run-20261209T040146Z-e6653e6c",
+    "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\run-data\\run-20261209T040146Z-e6653e6c",
+    "d01": "{\n  \"satellites\": [\n    {\n      \"longitude_rad\": 0.0174532925,\n      \"latitude_rad\": 0.069813170,\n      \"altitude_km\": 400.0,\n      \"heading_rad\": 1.57079632679\n    }\n  ],\n  \"groundStations\": [\n    {\n      \"id\": \"GS-1\",\n      \"longitude_rad\": 0.0,\n      \"latitude_rad\": 0.0,\n      \"altitude_km\": 0.0\n    }\n  ],\n  \"aircraft\": {\n    \"count\": 10,\n    \"speed_kmps\": {\n      \"min\": 0.20,\n      \"max\": 0.28\n    },\n    \"altitude_km\": {\n      \"min\": 8.0,\n      \"max\": 12.0\n    },\n    \"airport_database\": \"gadb_declatlon.csv\",\n    \"seed\": 12345\n  }\n}",
+    "raw": false,
+    "hdf5Filename": "run-data.h5",
+    "updatedAt": "2026-12-09T04:02:12.303381+00:00"
+  }
+]

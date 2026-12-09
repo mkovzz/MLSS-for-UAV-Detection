@@ -54,7 +54,7 @@
     <ClCompile Include="..\OutputWriter.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\physis_engine_main.cpp">
+    <ClCompile Include="..\physics_engine_main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
@@ -126,8 +126,28 @@
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
+  <ItemGroup>
+    <None Include="..\CommandInterface.py" />
+    <None Include="..\ConfigValidator.py" />
+    <None Include="..\PythonLauncher.py" />
+    <None Include="..\BackendControls.py" />
+    <None Include="..\RunController.py" />
+    <None Include="..\RunRegistry.py" />
+    <None Include="..\StatusPublisher.py" />
+    <None Include="..\RunFolderManager.py">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\RunFolder.py">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\RunDataStore.py">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\HDF5Reader.py">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="..\HDF5Writer.py">
+      <Filter>Source Files</Filter>
+    </None>
+  </ItemGroup>
 </Project>
-
-
-
-
