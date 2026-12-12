@@ -1,7 +1,7 @@
 {
   "asset": "D-08",
-  "updatedAt": "2026-11-17T01:54:08.286643+00:00",
-  "runId": "run-20261117T015407Z-aa63f0b1",
+  "updatedAt": "2026-12-09T04:01:47.177511+00:00",
+  "runId": "run-20261209T040146Z-e6653e6c",
   "runState": "complete",
   "progress": 1.0,
   "etaSeconds": null,
@@ -43,6 +43,122 @@
         "end_time_s": 1800.0,
         "step_size_s": 1.0,
         "storage_rate": 10
+      },
+      "returnCode": 0
+    },
+    {
+      "runId": "run-20261209T022950Z-53de73c2",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T022950Z-53de73c2",
+      "createdAt": "2026-12-09T02:29:50.332499+00:00",
+      "state": "complete",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 60.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
+      },
+      "returnCode": 0
+    },
+    {
+      "runId": "run-20261209T025021Z-38d7441d",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T025021Z-38d7441d",
+      "createdAt": "2026-12-09T02:50:21.536495+00:00",
+      "state": "running",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 60.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
+      }
+    },
+    {
+      "runId": "run-20261209T031543Z-732959cb",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T031543Z-732959cb",
+      "createdAt": "2026-12-09T03:15:43.412893+00:00",
+      "state": "complete",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 60.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
+      },
+      "returnCode": 0
+    },
+    {
+      "runId": "run-20261209T032720Z-abb54486",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T032720Z-abb54486",
+      "createdAt": "2026-12-09T03:27:20.004639+00:00",
+      "state": "complete",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 60.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
+      },
+      "returnCode": 0
+    },
+    {
+      "runId": "run-20261209T033329Z-2def58a7",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T033329Z-2def58a7",
+      "createdAt": "2026-12-09T03:33:29.896007+00:00",
+      "state": "complete",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 5.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
+      },
+      "returnCode": 0
+    },
+    {
+      "runId": "run-20261209T033640Z-1139356b",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T033640Z-1139356b",
+      "createdAt": "2026-12-09T03:36:40.922578+00:00",
+      "state": "complete",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 10.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
+      },
+      "returnCode": 0
+    },
+    {
+      "runId": "run-20261209T034022Z-285bb9a4",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T034022Z-285bb9a4",
+      "createdAt": "2026-12-09T03:40:22.161041+00:00",
+      "state": "complete",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 5.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
+      },
+      "returnCode": 0
+    },
+    {
+      "runId": "run-20261209T035304Z-2d799b46",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T035304Z-2d799b46",
+      "createdAt": "2026-12-09T03:53:04.006641+00:00",
+      "state": "complete",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 5.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
+      },
+      "returnCode": 0
+    },
+    {
+      "runId": "run-20261209T040146Z-e6653e6c",
+      "path": "C:\\Users\\benwh\\OneDrive\\Desktop\\Github_Repos\\MLSS-for-UAV-Detection\\runs\\run-20261209T040146Z-e6653e6c",
+      "createdAt": "2026-12-09T04:01:46.861043+00:00",
+      "state": "complete",
+      "controls": {
+        "start_time_s": 0.0,
+        "end_time_s": 3.0,
+        "step_size_s": 1.0,
+        "storage_rate": 1
       },
       "returnCode": 0
     }

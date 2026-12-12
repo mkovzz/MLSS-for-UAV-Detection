@@ -6,19 +6,21 @@ from pathlib import Path
 
 from CommandInterface import CommandInterface
 from ConfigValidator import ConfigValidator
+from RunDataStore import RunDataStore
 from RunController import RunController
 from RunRegistry import RunRegistry
 from StatusPublisher import StatusPublisher
 
 
 class BackendControls:
-    """Owns and coordinates one instance of each Backend Controls component."""
+    """Owns Backend Controls components and uses the Run Data Store singleton."""
 
     def __init__(self, root: Path | None = None) -> None:
         """Create the components and inject them into the command interface."""
         self.root = root or Path(__file__).resolve().parent
+        self.run_data_store = RunDataStore.instance()
         self.config_validator = ConfigValidator()
-        self.run_registry = RunRegistry(self.root)
+        self.run_registry = RunRegistry(self.root, on_run_created=self.run_data_store.register_run)
         self.run_controller = RunController()
         self.status_publisher = StatusPublisher(self.root / "D-08.json")
         self.command_interface = CommandInterface(
@@ -27,6 +29,7 @@ class BackendControls:
             run_registry=self.run_registry,
             run_controller=self.run_controller,
             status_publisher=self.status_publisher,
+            run_data_store=self.run_data_store,
         )
 
     def run(self) -> int:
